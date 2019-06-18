@@ -1,4 +1,3 @@
-![xx](https://office.xtradechain.com/signup/15370781rixhHE)
 
 
 วิธีการสมัคร [xtradechain.com](https://xtrade-th.blogspot.com/2019/05/xtradechaincom_26.html) ซึ่งทำกำไร 100%  สามารถสมัครได้ตามลิ้งค์
