@@ -1,5 +1,6 @@
 ![xtradechain.com](https://office.xtradechain.com/signup/15370781rixhHE)
 
+
 วิธีการสมัคร [xtradechain.com](https://xtrade-th.blogspot.com/2019/05/xtradechaincom_26.html) ซึ่งทำกำไร 100%  สามารถสมัครได้ตามลิ้งค์
 
 1.กดเข้าไปตามลิ้งค์ xtradechain.com จะเห็นแบบฟอร์มดังรูป  ให้ทำการกรองข้อมูล ดังรูป หลังจากนั้นให้กด กดสมัครสามาชิก จะมี E-Mail ยื่นยันสมาชิกเข้าไป
